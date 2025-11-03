@@ -1,10 +1,12 @@
-# Healthcare Appointment System
+# Employee Directory with Search
 
-A simple web-based application designed to streamline healthcare appointment bookings for patients and doctors. The system provides an easy-to-use interface for users to schedule, manage, and track medical appointments efficiently.
+This project is a simple and responsive **Employee Directory Web Application** that allows users to **view and search employee details easily**.  
+It provides a clean interface to list employees and instantly filter them by name using a dynamic search feature built with **JavaScript**.
 
 ---
 
 ## 👨‍💻 Team Members
+
 | Name | Role |
 |------|------|
 | **Aadhi Barath** | Team Leader |
@@ -16,23 +18,37 @@ A simple web-based application designed to streamline healthcare appointment boo
 
 ---
 
+## 🏫 College Details
+
+- **College Code:** 9528  
+- **College Name:** SCAD College of Engineering and Technology  
+- **Department:** Computer Science and Engineering  
+- **Scheme:** Naan Mudhalvan  
+- **Project Title:** Employee Directory with Search  
+
+---
+
 ## ⚙️ Technologies Used
-- **HTML5** – Structure of the web pages  
-- **CSS3** – Styling and layout  
-- **JavaScript** – Interactivity and dynamic functionality  
+
+- **HTML5** – For creating the structure and layout of the web pages  
+- **CSS3** – For styling and responsive design  
+- **JavaScript (ES6)** – For adding interactivity, dynamic search, and data manipulation  
 
 ---
 
 ## 🧠 Key Features
-- User-friendly interface for booking appointments  
-- Doctor and patient information management  
-- Responsive design for desktop and mobile  
-- Efficient scheduling and record management  
-- Data validation using JavaScript  
+
+- Displays all employee details in a clean, card-based layout  
+- Provides **instant search filtering** by employee name  
+- Fully **responsive design** (works on desktop and mobile)  
+- Simple and easy-to-maintain front-end code  
+- Ideal for beginner-friendly web development demonstration  
 
 ---
 
 ## 🚀 How to Run This Project
-1. Download or clone this repository:
+
+1. **Clone this repository** or **download the ZIP file**:
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
+   git clone https://github.com/your-username/employee-directory.git
+
